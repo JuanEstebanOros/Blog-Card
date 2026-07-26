@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    
+    body{
+      background-color: rgb(237, 205, 64);
+      font-family: 'Inter', sans-serif;
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+    }
+
+    .card{
+      background-color:white;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 08px 8px 0px black;
+      border-radius: 10px;
+      width: 400px;
+      margin-top: 150px;
+      padding: 20px;
+      margin-bottom: 20px;
+      border: 1px solid rgb(3, 3, 3);
+      
+    }
+
+    #card-image{
+      width: 400px;
+      height: 250px;
+     justify-content: center;
+     align-self: center;
+     display: flex;
+     border-radius: 20px;
+     margin-bottom: 20px;
+
+      
+    }
+   
+    #category{
+      background-color: rgb(237, 205, 64);
+      width: 100px;
+      border-radius: 5px;
+      color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      margin-bottom: 20px;
+      
+    }
+
+    p{
+      color: rgb(128, 128, 128);
+     
+    }
+
+    .author{
+      display: flex;
+      align-items: center;
+      font-weight: bold;
+      border-radius: 3px;
+      gap: 10px;
+    }
+
+
+  </style>
+</head>
+<body>
+
+
+
+  <div class="card">
+     <img src="./assets/images/illustration-article.svg" alt="Web 3.0" id="card-image">
+     <span id="category">Learning</span>
+     <span>Published 21 Dec 2023</span>
+     <h2>HTML & CSS foundations </h2>
+     <p>These languages are the backbone of every website, defining structure, content, and presentation.</p>
+
+      <div class="author">
+       <img src="./assets/images/image-avatar.webp" alt="Greg Hooper" class="avatar">
+       <span>Greg Hooper</span>
+
+      </div>
+  </div>
+
+ 
+
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Juan Oros</a>.
+  </footer>
+</body>
+</html>
